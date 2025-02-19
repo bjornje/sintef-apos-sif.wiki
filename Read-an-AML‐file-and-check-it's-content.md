@@ -3,7 +3,7 @@ using Sintef.Apos.Sif;
 Console.WriteLine("Hello, lets read an aml-file and inspect the result");
 var builder = new Builder();
 
-var inputFileName = @"E:\SIF\Johan Sverdrup v2\FG\JS_FG_A-F.01a-064 v2.aml";
+var inputFileName = "MyTestSif.aml";
 builder.LoadFromFile(inputFileName);
 
 if (builder.Errors.Any())
