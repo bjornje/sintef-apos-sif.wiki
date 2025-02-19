@@ -1,3 +1,4 @@
+```
 using Sintef.Apos.Sif;
 
 Console.WriteLine("Hello, lets read an aml-file and inspect the result");
@@ -26,3 +27,4 @@ foreach(var sif in builder.SIFs)
         }
     }
 }
+```
