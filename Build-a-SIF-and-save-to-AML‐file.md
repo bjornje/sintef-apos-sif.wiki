@@ -1,3 +1,4 @@
+```
 using Sintef.Apos.Sif;
 
 Console.WriteLine("Hello, lets build a simple SIF and save to aml-file");
@@ -38,3 +39,4 @@ else
 {
     foreach (var error in builder.Errors) Console.WriteLine($"[{error.Node.Path}] {error.Message}");
 }
+```
