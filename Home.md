@@ -19,3 +19,6 @@ SIFComponent
 ### Group
 - Has a collection of Groups and Components
 - Votes kooN between members of the collection of Groups and Components
+
+### SIFComponent
+- Can be of the InputDeviceComponent, LogicSolverComponent of FinalElementComponent
