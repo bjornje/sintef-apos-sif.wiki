@@ -38,4 +38,7 @@ Is the value delivered in the most natural type for this attribute. It can be of
 ### ObjectValue
 Is the value delived in .NET Type **object**.
 
+### StringValue
+Is the value delived in .NET Type **string**. It is the value used inside the AML-file.
+
 
