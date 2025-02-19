@@ -10,12 +10,12 @@ SIF
 SIFComponent
 
 ### SIF
-Has a collection of SIFSubsystems, which can be of type InputDeviceSubsystem, LogicSolverSubsystem or FinalElementSubsystem.
+- Has a collection of SIFSubsystems, which can be of type InputDeviceSubsystem, LogicSolverSubsystem or FinalElementSubsystem
 
 ### SIFSubsystem
-Has a collection of Groups.
-Votes MooN between members of the collection of Groups.
+- Has a collection of Groups
+- Votes MooN between members of the collection of Groups
 
 ### Group
-Has a collection of Groups and Components.
-Votes kooN between members of the collection of Groups and Components.
+- Has a collection of Groups and Components
+- Votes kooN between members of the collection of Groups and Components
