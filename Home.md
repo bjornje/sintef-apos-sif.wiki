@@ -22,3 +22,19 @@ SIFComponent
 
 ### SIFComponent
 - Can be of the InputDeviceComponent, LogicSolverComponent of FinalElementComponent
+
+## Attributes
+Each object in the model has a number of pre-defined attributes.
+As an example, the SIF has an attribute named MaxAllowableResponseTime of type Seconds.
+
+Each attribute have three ways of exposing the value.
+- Value
+- ObjectValue
+- StringValue
+
+### Value
+Is the value delivered in the most natural type for this attribute. It can be of .NET Type **int**, **double**, **bool** or **string**, ready to be used in your application.
+
+### ObjectValue is the value delived in .NET Type **object**.
+
+
