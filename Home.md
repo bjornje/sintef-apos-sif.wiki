@@ -21,7 +21,7 @@ SIFComponent
 - Votes kooN between members of the collection of Groups and Components
 
 ### SIFComponent
-- Can be of the InputDeviceComponent, LogicSolverComponent of FinalElementComponent
+- Can be of type InputDeviceComponent, LogicSolverComponent of FinalElementComponent
 
 ## Attributes
 Each object in the model has a number of pre-defined attributes.
