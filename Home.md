@@ -35,6 +35,7 @@ Each attribute have three ways of exposing the value.
 ### Value
 Is the value delivered in the most natural type for this attribute. It can be of .NET Type **int**, **double**, **bool** or **string**, ready to be used in your application.
 
-### ObjectValue is the value delived in .NET Type **object**.
+### ObjectValue
+Is the value delived in .NET Type **object**.
 
 
