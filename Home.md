@@ -3,29 +3,29 @@
 ## The model
 The SDK adopts the same struckture as the UML model of the APOS project.
 
-SIF
-> SIFSubsystem
+SafetyInstrumentedFunction
+> Subsystem
 > > Group
 > > > Group,
-SIFComponent
+SISDeviceRequirements
 
-### SIF
-- Has a collection of SIFSubsystems, which can be of type InputDeviceSubsystem, LogicSolverSubsystem or FinalElementSubsystem
+### SafetyInstrumentedFunction
+- Has a collection of Subsystems, which can be of type InputDeviceSubsystem, LogicSolverSubsystem or FinalElementSubsystem
 
-### SIFSubsystem
+### Subsystem
 - Has a collection of Groups
 - Votes MooN between members of the collection of Groups
 
 ### Group
 - Has a collection of Groups and Components
-- Votes kooN between members of the collection of Groups and Components
+- Votes MooN between members of the collection of Groups and Components
 
-### SIFComponent
-- Can be of type InputDeviceComponent, LogicSolverComponent of FinalElementComponent
+### SISDeviceRequirements
+- Can be of type InputDeviceRequirements, LogicSolverRequirements of FinalElementRequirements
 
 ## Attributes
 Each object in the model has a number of pre-defined attributes.
-As an example, the SIF has an attribute named MaxAllowableResponseTime of type Seconds.
+As an example, the SafetyIInstrumentedFunction has an attribute named MaxAllowableSIFResponseTime of type duration_seconds.
 
 Each attribute have three ways of exposing the value.
 - Value
@@ -41,4 +41,8 @@ Is the value delived in .NET Type **object**.
 ### StringValue
 Is the value delived in .NET Type **string**. It is the value used inside the AML-file.
 
-
+### OrderedListType
+An attribute can also be defined a an ordered list of values. Ordered list atributes have three ways of exposing the values.
+- Values
+- ObjectValues
+- StringValues
