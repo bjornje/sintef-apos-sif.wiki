@@ -33,7 +33,7 @@ Each attribute have three ways of exposing the value.
 - StringValue
 
 ### Value
-Is the value delivered in the most natural type for this attribute. It can be of .NET Type **int**, **double**, **bool** or **string**, ready to be used in your application.
+Is the value delivered in the most natural type for this attribute. It can be of .NET Type **int?**, **double?**, **bool?** or **string**, ready to be used in your application.
 
 ### ObjectValue
 Is the value delived in .NET Type **object**.
@@ -46,3 +46,12 @@ An attribute can also be defined a an ordered list of values. Ordered list atrib
 - Values
 - ObjectValues
 - StringValues
+
+### Values
+Is the value delivered in the most natural type for this attribute. It can be of .NET Type **IEnumerable<int?>**, **IEnumerable<double?>**, **IEnumerable<bool?>** or **IEnumerable<string>**, ready to be used in your application.
+
+### ObjectValues
+Is the value delived in .NET Type **IEnumerable<object>**.
+
+### StringValues
+Is the value delived in .NET Type **IEnumerable<string>**. It is the value used inside the AML-file.
