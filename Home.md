@@ -48,7 +48,7 @@ An attribute can also be defined a an ordered list of values. Ordered list atrib
 - StringValues
 
 ### Values
-Is the value delivered in the most natural type for this attribute. It can be of .NET Type **IEnumerable<int?>**, **IEnumerable<double?>**, **IEnumerable<bool?>** or **IEnumerable<string>**, ready to be used in your application.
+Is the value delivered in the most natural type for this attribute. It can be of .NET Type **IEnumerable<int?>**, **IEnumerable<double?>**, **IEnumerable<bool?>** or **IEnumerable<string>**.
 
 ### ObjectValues
 Is the value delived in .NET Type **IEnumerable<object>**.
