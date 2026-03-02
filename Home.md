@@ -42,10 +42,11 @@ Is the value delived in .NET Type **object**.
 Is the value delived in .NET Type **string**. It is the value used inside the AML-file.
 
 ### OrderedListType
-An attribute can also be defined a an ordered list of values. Ordered list atributes have three ways of exposing the values.
+An attribute can also be defined a an ordered list of values. Ordered list atributes have four ways of exposing the values.
 - Values
 - ObjectValues
 - StringValues
+- Items
 
 ### Values
 Is the value delivered in the most natural type for this attribute. It can be of .NET Type **IEnumerable\<int?>**, **IEnumerable\<double?>**, **IEnumerable\<bool?>** or **IEnumerable\<string>**.
@@ -55,3 +56,6 @@ Is the value delived in .NET Type **IEnumerable\<object>**.
 
 ### StringValues
 Is the value delived in .NET Type **IEnumerable\<string>**. It is the value used inside the AML-file.
+
+### Items
+Is a collection of attributes that holds the values of the orderd list.
