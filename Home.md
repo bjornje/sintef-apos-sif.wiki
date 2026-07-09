@@ -4,7 +4,8 @@
 The SDK adopts the same struckture as the UML model of the APOS project.
 
 SafetyInstrumentedFunction
-> Group
+> Group,
+SISDeviceRequirements
 > > Group,
 SISDeviceRequirements
 
