@@ -4,17 +4,12 @@
 The SDK adopts the same struckture as the UML model of the APOS project.
 
 SafetyInstrumentedFunction
-> Subsystem
-> > Group
-> > > Group,
+> Group
+> > Group,
 SISDeviceRequirements
 
 ### SafetyInstrumentedFunction
 - Has a collection of Subsystems, which can be of type InputDeviceSubsystem, LogicSolverSubsystem or FinalElementSubsystem
-
-### Subsystem
-- Has a collection of Groups
-- Votes MooN between members of the collection of Groups
 
 ### Group
 - Has a collection of Groups and Components
@@ -40,6 +35,16 @@ Is the value delived in .NET Type **object**.
 
 ### StringValue
 Is the value delived in .NET Type **string**. It is the value used inside the AML-file.
+
+### Constraints
+Some attributes accept only specific values.
+As an example, the SafetyInstrumentedFunction has an attribute named SafetyIntegrityLevelRequirement of type SILLevel.
+The allowed values are exposed in the static class v_SILLevel as constants easily accessible by intellisense when coding.
+- v_SILLevel.SIL_1 = "SIL 1"
+- v_SILLevel.SIL_2 = "SIL 2"
+- v_SILLevel.SIL_3 = "SIL 3"
+- v_SILLevel.SIL_4 = "SIL 4"
+- v_SILLevel.SIL_0 = "SIL 0"
 
 ### OrderedListType
 An attribute can also be defined a an ordered list of values. Ordered list atributes have four ways of exposing the values.
