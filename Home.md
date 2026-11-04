@@ -1,6 +1,6 @@
 # Welcome to the sintef-apos-sif SDK
 
-## The model - Version 34
+## The model
 ![alt](https://github.com/bjornje/sintef-apos-sif/blob/master/SIFEditor/Resources/APOS_SIF.png)
 
 The SDK adopts the same struckture as the UML model of the APOS project.
