@@ -4,13 +4,12 @@
 The SDK adopts the same struckture as the UML model of the APOS project.
 
 SafetyInstrumentedFunction
-> Group,
-SISDeviceRequirements
+> Group (representing a subsystem)
 > > Group,
 SISDeviceRequirements
 
 ### SafetyInstrumentedFunction
-- Has a collection of Subsystems, which can be of type InputDeviceSubsystem, LogicSolverSubsystem or FinalElementSubsystem
+- Has a collection of Groups. Each Group represents a subsystem, which can be of type "input device subsystem", "logic solver subsystem", "final element subsystem" or "composite subsystem". The Group of type "composite subsystem" can hold any type of component.
 
 ### Group
 - Has a collection of Groups and Components
