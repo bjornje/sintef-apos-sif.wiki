@@ -1,8 +1,9 @@
 # Welcome to the sintef-apos-sif SDK
 
 ## The model
-The SDK adopts the same struckture as the UML model of the APOS project.
 ![alt](https://github.com/bjornje/sintef-apos-sif/blob/master/SIFEditor/Resources/APOS_SIF.png)
+
+The SDK adopts the same struckture as the UML model of the APOS project.
 
 SafetyInstrumentedFunction
 > Group (representing a subsystem)
