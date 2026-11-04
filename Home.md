@@ -9,7 +9,7 @@ SafetyInstrumentedFunction
 SISDeviceRequirements
 
 ### SafetyInstrumentedFunction
-- Has a collection of Groups. Each Group represents a subsystem, which can be of type "input device subsystem", "logic solver subsystem", "final element subsystem" or "composite subsystem". The Group of type "composite subsystem" can hold any type of component.
+- Has a collection of Groups. Each Group represents a subsystem, which can be of type *input device subsystem*, "logic solver subsystem", "final element subsystem" or "composite subsystem". The Group of type "composite subsystem" can hold any type of component.
 
 ### Group
 - Has a collection of Groups and Components
